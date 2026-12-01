@@ -369,8 +369,13 @@ ul.banner-lembrete {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
+  transition: all 0.3s ease;
 }
 
+.btn-voltar:hover {
+  color: #ffffff;
+  background-color: #042849;
+}
 .btn-voltar img {
   width: 18px;
   height: auto;
