@@ -1,0 +1,161 @@
+/* Ajustes compartilhados de leitura, foco e uso por toque. */
+:root {
+  --espaco-secao: clamp(2rem, 5vw, 4rem);
+  --alvo-toque: 44px;
+}
+
+body {
+  line-height: 1.6;
+}
+
+main > section + section {
+  margin-top: var(--espaco-secao);
+}
+
+main p {
+  max-width: 72ch;
+  margin-inline: auto;
+  line-height: 1.7;
+  text-align: left;
+}
+
+main h1,
+main h2,
+main h3 {
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+main h1 {
+  font-size: clamp(1.8rem, 4vw, 3rem);
+}
+
+main h2 {
+  font-size: clamp(1.4rem, 3vw, 2.15rem);
+}
+
+main h3 {
+  font-size: clamp(1.15rem, 2.2vw, 1.5rem);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+[role="button"],
+.btn-voltar,
+.btn-salvar,
+.btn-cancelar,
+.btn-submit,
+.btn-enviar,
+.footer-links a,
+.footer-contato a,
+.footer-redes a,
+header nav a {
+  min-height: var(--alvo-toque);
+}
+
+header nav li a,
+.footer-links a,
+.footer-contato a,
+.footer-redes a,
+.btn-voltar,
+.btn-salvar,
+.btn-cancelar,
+.btn-submit,
+.btn-enviar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+header nav li a {
+  width: 100%;
+}
+
+.footer-redes a {
+  width: var(--alvo-toque);
+  height: var(--alvo-toque);
+}
+
+.rotina-desc {
+  text-align: center;
+}
+
+button,
+[role="button"],
+.btn-voltar,
+.btn-salvar,
+.btn-cancelar,
+.btn-submit,
+.btn-enviar {
+  transition: background-color 180ms ease, color 180ms ease,
+    box-shadow 180ms ease, transform 180ms ease;
+}
+
+button:hover,
+[role="button"]:hover,
+.btn-voltar:hover,
+.btn-salvar:hover,
+.btn-cancelar:hover,
+.btn-submit:hover,
+.btn-enviar:hover {
+  filter: brightness(0.94);
+}
+
+:focus-visible {
+  outline: 3px solid #f0a928;
+  outline-offset: 3px;
+}
+
+.menu-btn {
+  width: var(--alvo-toque);
+  height: var(--alvo-toque);
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-btn img {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+}
+
+.menu-btn .icone-fechar,
+.menu-btn[aria-expanded="true"] .icone-abrir {
+  display: none;
+}
+
+.menu-btn[aria-expanded="true"] .icone-fechar {
+  display: block;
+}
+
+@media (max-width: 700px) {
+  .menu-btn {
+    display: flex;
+  }
+
+  main {
+    padding-inline: clamp(1rem, 4vw, 1.5rem);
+  }
+
+  main p {
+    font-size: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

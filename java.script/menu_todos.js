@@ -10,6 +10,7 @@ function toggleSidebar() {
     navegation_header.classList.toggle(`aberto`, showSidebar);
     content.style.filter = showSidebar ? `blur(2px)` : ``;
     menuButton.setAttribute(`aria-expanded`, showSidebar);
+    menuButton.setAttribute(`aria-label`, showSidebar ? `Fechar menu` : `Abrir menu`);
     document.body.classList.toggle(`no-scroll`, showSidebar);
 }
 

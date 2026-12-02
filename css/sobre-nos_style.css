@@ -98,6 +98,7 @@ header nav ul li a.ativo {
     height: 190px;
     overflow: hidden;
     border-radius: 12px;
+    background: linear-gradient(rgba(23, 67, 111, 0.2), rgba(23, 67, 111, 0.2)), url("../img_sobre-nos/monte-pedras.png") center / cover no-repeat;
 }
 
 .imagem-introducao img {

@@ -180,7 +180,7 @@ function desenharMusculos(musculos, foto) {
     for (let i = 0; i < musculos.length; i++) {
         nomes.push(nomesMusculos[musculos[i]] || musculos[i]);
     }
-    html += '<p class="texto-musculos"><b>Ativa:</b> ' + nomes.join(', ') + '</p></div>';
+    html += '<p class="texto-musculos"><strong>Ativa:</strong> ' + nomes.join(', ') + '</p></div>';
     return html;
 }
 
@@ -227,7 +227,7 @@ function abrirTreino(letra) {
     for (let i = 0; i < lista.length; i++) {
         if (lista[i].treino === letra) {
             html += '<div class="item" onclick="abrirExercicio(\'academia\', ' + i + ')">';
-            html += '<b>' + (lista[i].nome || 'Exercício') + '</b><br>';
+            html += '<strong>' + (lista[i].nome || 'Exercício') + '</strong><br>';
             html += '<small>' + (lista[i].descricao || '') + '</small>';
             html += '</div>';
             quantos++;
@@ -253,7 +253,7 @@ function abrirModo(modo) {
     const lista = exercicios[modo];
     for (let i = 0; i < lista.length; i++) {
         html += '<div class="item" onclick="abrirExercicio(\'' + modo + '\', ' + i + ')">';
-        html += '<b>' + (lista[i].nome || 'Exercício') + '</b><br>';
+        html += '<strong>' + (lista[i].nome || 'Exercício') + '</strong><br>';
         html += '<small>' + (lista[i].descricao || '') + '</small>';
         html += '</div>';
     }
@@ -435,7 +435,7 @@ function desenharHistorico() {
     let html = '';
     let contador = 0;
     for (let i = treinos.length - 1; i >= 0 && contador < 5; i--) {
-        html += '<li><b>' + treinos[i].nome + '</b> - ' + resumo(treinos[i]) + ' (+' + treinos[i].xp + ' XP)</li>';
+        html += '<li><strong>' + treinos[i].nome + '</strong> - ' + resumo(treinos[i]) + ' (+' + treinos[i].xp + ' XP)</li>';
         contador++;
     }
     lista.innerHTML = html;

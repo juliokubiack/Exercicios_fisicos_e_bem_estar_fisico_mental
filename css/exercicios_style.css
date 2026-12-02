@@ -88,7 +88,15 @@ header nav ul li a.ativo {
 
 /* === banner === */
 .banner {
-  display: none;
+  display: block;
+  min-height: clamp(220px, 38vw, 460px);
+  padding: 2vw;
+  position: relative;
+  border-radius: 1.3vw;
+  background-image: linear-gradient(90deg, rgba(255,255,255,.68), rgba(255,255,255,0)), url("../img_exercicios/banner.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 /* === por que === */
@@ -479,6 +487,12 @@ footer {
     display: block;
     padding: 2vw;
     position: relative;
+    min-height: clamp(220px, 38vw, 460px);
+    border-radius: 1.3vw;
+    background-image: linear-gradient(90deg, rgba(255,255,255,.68), rgba(255,255,255,0)), url("../img_exercicios/banner.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
   }
 
   .banner h1 {
@@ -491,12 +505,6 @@ footer {
 
   .banner span {
     font-weight: 700;
-  }
-
-  .banner img {
-    border-radius: 1.3vw;
-    width: 100%;
-    display: block;
   }
 
   /* === por que === */

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-br">
+<html lang="pt-BR">
  
 <head>
   <meta charset="UTF-8" />
@@ -19,6 +19,7 @@
     <script type="module" src="java.script/contato.js"></script>
 
   <link rel="stylesheet" href="css/footer_todos.css" />
+  <link rel="stylesheet" href="css/acessibilidade-geral.css">
 </head>
 
 <body>
@@ -41,9 +42,9 @@
           <li class="item-fechar"><a href="#" id="fecharMenu">Fechar </a></li>
         </ul>
       </nav>
-      <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false">
-        <span class="icone-abrir">☰</span>
-        <span class="icone-fechar"></span>
+      <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="navegation_header">
+        <img class="icone-abrir" src="img_rotina/icon-menu.svg" alt="" aria-hidden="true">
+        <img class="icone-fechar" src="img_rotina/icon-close.svg" alt="" aria-hidden="true">
       </button>
       <div class="header-icones">
          <span class="avatar"
@@ -58,18 +59,10 @@
     </header>
   <main id="content">
     <section class="banner">
-      <ul>
-        <li>
-          <h1>Contate-nos</h1>
-        </li>
-        <li>
-          <p>
-            Quer falar com a gente? Preencha o formulário abaixo e
-            responderemos sua dúvida o quanto antes.
-          </p>
-        </li>
-      </ul>
-      <img src="img_sobre-nos/cerebro-pensante-grande.png" alt="Carebro-banner" />
+      <div class="banner-text">
+        <h1>Contate-nos</h1>
+        <p>Quer falar com a gente? Preencha o formulário abaixo e responderemos sua dúvida o quanto antes.</p>
+      </div>
     </section>
     <section class="form">
       <form id="contatoForm">
@@ -95,13 +88,13 @@
           <div class="opcoes">
             <label class="opcao">
               <input type="radio" name="retorno" value="telefone" />
-              <span class="radio-custom"></span>
+              <span class="radio-custom" aria-hidden="true"></span>
               telefone
             </label>
  
             <label class="opcao">
               <input type="radio" name="retorno" value="email" />
-              <span class="radio-custom"></span>
+              <span class="radio-custom" aria-hidden="true"></span>
               e-mail
             </label>
           </div>
@@ -140,9 +133,9 @@
         <p><a href="tel:+5547999999999">47 99999-9999</a></p>
       </div>
        <div class="footer-redes">
-        <a href="https://www.facebook.com/profile.php?id=61594357695006&mibextid=wwXIfr"><img src="img_rotina/facebook.svg" alt="Facebook"></a>
-        <a href="https://www.tiktok.com/@bewellifc"><img src="img_rotina/tiktok.svg" alt="TikTok"></a>
-        <a href="https://www.instagram.com/bewellpi/"><img src="img_rotina/instagram.svg" alt="Instagram"></a>
+        <a href="https://www.facebook.com/profile.php?id=61594357695006&mibextid=wwXIfr"><img src="img_progresso/facebook.svg" alt="Facebook"></a>
+        <a href="https://www.tiktok.com/@bewellifc"><img src="img_progresso/tiktok.svg" alt="TikTok"></a>
+        <a href="https://www.instagram.com/bewellpi/"><img src="img_progresso/instagram.svg" alt="Instagram"></a>
       </div>
     </div>
   </footer>

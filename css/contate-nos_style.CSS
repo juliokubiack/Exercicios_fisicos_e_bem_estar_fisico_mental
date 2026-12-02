@@ -310,9 +310,6 @@ main {
     border-color: var(--azul-medio);
 }
 
-.form p.caixa:nth-child(4) {
-    grid-column: span 2;
-}
 
 .form label.s-radio {
     display: block;

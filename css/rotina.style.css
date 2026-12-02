@@ -81,12 +81,26 @@ section.inicio {
 }
 
 .banner-container {
-  display: none;
+  display: block;
+  position: relative;
+  width: 100%;
+  min-height: clamp(190px, 32vw, 360px);
   margin-bottom: 1.5rem;
+  background: url("../img_rotina/banner.png") center / cover no-repeat;
+  border-radius: 1rem;
+  overflow: hidden;
 }
 
 .banner-container h1{
-  display: none;
+  display: block;
+  position: absolute;
+  top: 50%;
+  left: clamp(1rem, 8vw, 5rem);
+  max-width: 70%;
+  transform: translateY(-50%);
+  color: #172b45;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  text-align: left;
 }
 
 section.inicio h1,
@@ -640,12 +654,13 @@ footer {
 
   .banner-container h1 {
     display: block;
-    font-size: 3rem;
-    font-weight: 400;
-    position: absolute;
-    top: 34%;
-    left: 10%;
-    color: #000000;
+    top: 50%;
+    left: clamp(1rem, 8vw, 5rem);
+    max-width: 70%;
+    transform: translateY(-50%);
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    text-align: left;
+    color: #172b45;
   }
 
   .banner-container span {
@@ -708,4 +723,14 @@ footer {
     width: 20px;
     height: 20px;
   }
+}
+
+section.inicio .banner-container h1 {
+  top: 50%;
+  left: clamp(1rem, 8vw, 5rem);
+  max-width: 70%;
+  transform: translateY(-50%);
+  color: #172b45;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  text-align: left;
 }
